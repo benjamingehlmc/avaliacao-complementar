@@ -4,8 +4,8 @@
 
 Loja fictícia de periféricos e itens digitais. O primeiro login via Discord cria a conta no D1 com **1000 créditos**. O checkout é validado no servidor: saldo, estoque, dedução, baixa de estoque e recibo histórico.
 
-- **URL do projeto:** `https://SEU-PROJETO.pages.dev`  <!-- preencher -->
-- **Repositório:** `https://github.com/SEU-USUARIO/SEU-REPO`  <!-- preencher -->
+- **URL do projeto:** `https://avaliacao-complementar.pages.dev`  
+- **Repositório:** `https://github.com/benjamingehlmc/avaliacao-complementar`  
 - **Licença:** MIT
 
 ## Stack
